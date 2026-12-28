@@ -1,0 +1,14 @@
+name: protodec
+version: 0.1.5
+
+authors:
+  - Omar Roth <omarroth@protonmail.com>
+  - Invidous team
+
+targets:
+  protodec:
+    main: src/protodec.cr
+
+crystal: ">= 0.34.0, < 2.0.0"
+
+license: GPLv3

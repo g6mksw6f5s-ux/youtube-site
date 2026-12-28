@@ -1,0 +1,33 @@
+---
+version: 1.0
+shards:
+  db:
+    git: https://github.com/crystal-lang/crystal-db.git
+    version: 0.13.1
+  pg:
+    git: https://github.com/will/crystal-pg.git
+    version: 0.28.0
+  sqlite3:
+    git: https://github.com/crystal-lang/crystal-sqlite3.git
+    version: 0.21.0
+  radix:
+    git: https://github.com/luislavena/radix.git
+    version: 0.4.1
+  backtracer:
+    git: https://github.com/sija/backtracer.cr.git
+    version: 1.2.2
+  exception_page:
+    git: https://github.com/crystal-loot/exception_page.git
+    version: 0.4.1
+  kemal:
+    git: https://github.com/kemalcr/kemal.git
+    version: 1.6.0
+  protodec:
+    git: https://github.com/iv-org/protodec.git
+    version: 0.1.5
+  athena-negotiation:
+    git: https://github.com/athena-framework/negotiation.git
+    version: 0.2.0
+  http_proxy:
+    git: https://github.com/mamantoha/http_proxy.git
+    version: 0.17.0

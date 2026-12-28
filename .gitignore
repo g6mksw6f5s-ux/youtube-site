@@ -1,0 +1,9 @@
+.secrets/
+runtime/
+.env
+invidious/config/config.yml
+__pycache__/
+*.pyc
+*.log
+*.pid
+.DS_Store

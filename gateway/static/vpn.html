@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VPN — YouTube</title>
+  <link rel="stylesheet" href="/__ui/vpn.css">
+</head>
+<body>
+  <header class="top">
+    <a class="back" href="/">← К видео</a>
+    <div class="brand"><span class="icon"></span> YouTube</div>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="row">
+        <h2>Подписка</h2>
+        <div id="subBadge" class="badge">Проверка…</div>
+      </div>
+      <p class="hint">Подойдёт https-ссылка любого провайдера. Сайт сам определит формат, дождётся ответа подписки и только потом откроет серверы.</p>
+      <form id="subForm" class="sub-form">
+        <input id="subUrl" type="url" inputmode="url" autocomplete="off" placeholder="https://provider.example/sub/...">
+        <button id="subBtn" class="primary" type="submit">Добавить подписку</button>
+      </form>
+      <div id="subMeta" class="meta"></div>
+    </section>
+
+    <section class="card status-card" id="statusCard">
+      <div>
+        <div class="label">Состояние сервера</div>
+        <div id="statusText" class="status">Проверка…</div>
+        <div id="meta" class="meta"></div>
+      </div>
+      <button id="toggleBtn" class="primary" type="button" disabled>Подключить</button>
+    </section>
+
+    <section class="card" id="serversCard">
+      <div class="row">
+        <h2>Серверы</h2>
+        <button id="refreshBtn" class="ghost" type="button" disabled>Обновить список</button>
+      </div>
+      <p id="serversHint" class="hint">Ожидаем ответ от подписки.</p>
+      <div id="serverList" class="servers"></div>
+    </section>
+  </main>
+
+  <script src="/__ui/vpn.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+name: athena-negotiation
+
+version: 0.2.0
+
+crystal: ~> 1.13
+
+license: MIT
+
+repository: https://github.com/athena-framework/negotiation
+
+documentation: https://athenaframework.org/Negotiation
+
+description: |
+  Framework agnostic content negotiation library.
+
+authors:
+  - George Dietrich <dev@dietrich.pub>
